@@ -18,7 +18,7 @@
 ## 🚀 À propos de moi
 
 - 🎓 Carrière et Performance **Réseaux et Sécurité informatique**
-- 🔐 Notre carrière et mon rêve reposent sur la **cybersécurité**
+- 🔐 Notre carrière et rêve reposent sur la **cybersécurité**
 - 🏢 Promoteur de **3M DIGIT**, entreprise lancée en **octobre 2025**
 - 🔭 Nous nous interessons à l'analyse réseau, à la sécurité des systèmes et à l'étude des *firmwares*
 - 📚 Nous apprenons en continu : Télécommunications, Réseaux, Anglais
